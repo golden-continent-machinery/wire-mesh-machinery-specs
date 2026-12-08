@@ -1,5 +1,8 @@
 # Golden Continent Machinery — Wire Mesh & Wire Processing Machinery Technical Reference (2026)
 
+**Languages / Idiomas:** **English (README)** · [Español — América Latina](docs/es/especificaciones-maquinas-malla-gaviones.md) · [Português — Brasil](docs/pt/especificacoes-maquinas-tela-gabiao-brasil.md)
+**Structured CSV Datasets (2026):** [Gabion Machines CSV](data/gabion-machines-specs-2026.csv) · [Full-Line Wire Mesh Machinery CSV](data/full-line-machinery-specs-2026.csv)
+
 Open technical selection tables and plant-planning specifications maintained by **HEBEI GOLDEN CONTINENT HARDWARE LTD** (Est. 1985 · Anping County, Hebei, China · 25,000 m² facility · 200+ staff · ISO 9001 & CE Certified).
 
 - **Full-Line Machinery Portal (EN / ES / PT):** https://jinjuemachinery.com/
